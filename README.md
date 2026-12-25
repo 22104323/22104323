@@ -27,12 +27,14 @@ Then I tried to break it. Too many connections shut the server down and a frozen
 
 ## Projects
 
-| Project | The problem | What I did |
-|---|---|---|
-| [**callguard**](https://github.com/ReidoBoss/callguard)<br>Vue, Gemma 4 | Call centers check the quality of their calls, but the recordings are private. | Worked on the product and front end in a team of four. It checks calls with an AI model on local hardware, so the recordings stay in the building. **First place at the ALMA Hackathon 2026.** |
-| [**reliability-labs**](https://github.com/buildsbydaryll/reliability-labs)<br>Python, FastAPI, PostgreSQL | A booking service retried after a timeout and booked the same slot twice. | Reproduced it with a failing test, then fixed it so that a repeated request can't book again. One command runs the whole lab. |
-| [**server-hardening**](https://github.com/buildsbydaryll/server-hardening)<br>Ansible, Linux | A fresh server on the internet needs locking down, without locking yourself out. | Wrote one playbook that secures an Ubuntu or Debian server and a second that checks every change without touching anything. |
-| [**case-studies**](https://github.com/buildsbydaryll/case-studies)<br>Django, Docker | Two problems from client work: a rate limit that had to hold under parallel requests, and a deploy with no new open ports. | Wrote up what went wrong, what I chose, how I tested it, and what I traded away. |
+<div align="center">
+
+<a href="https://github.com/ReidoBoss/callguard"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/project-callguard-dark.svg"><img src=".assets/project-callguard-light.svg" alt="callguard: Vue, Gemma 4. The problem: Call centers check the quality of their calls, but the recordings are private. What I did: Worked on the product and front end in a team of four. It checks calls with an AI model on local hardware, so the recordings stay in the building. First place, ALMA Hackathon 2026."></picture></a>
+<a href="https://github.com/buildsbydaryll/reliability-labs"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/project-reliability-labs-dark.svg"><img src=".assets/project-reliability-labs-light.svg" alt="reliability-labs: Python, FastAPI, PostgreSQL. The problem: A booking service retried after a timeout and booked the same slot twice. What I did: Reproduced it with a failing test, then fixed it so that a repeated request can&#x27;t book again. One command runs the whole lab."></picture></a>
+<a href="https://github.com/buildsbydaryll/server-hardening"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/project-server-hardening-dark.svg"><img src=".assets/project-server-hardening-light.svg" alt="server-hardening: Ansible, Linux. The problem: A fresh server on the internet needs locking down, without locking yourself out. What I did: Wrote one playbook that secures an Ubuntu or Debian server and a second that checks every change without touching anything."></picture></a>
+<a href="https://github.com/buildsbydaryll/case-studies"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/project-case-studies-dark.svg"><img src=".assets/project-case-studies-light.svg" alt="case-studies: Django, Docker. The problem: A rate limit had to hold under parallel requests, and a deploy could open no new ports. What I did: Wrote up what went wrong in both, what I chose, how I tested it, and what I traded away."></picture></a>
+
+</div>
 
 ## What I work with
 

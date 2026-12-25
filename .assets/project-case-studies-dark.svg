@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="310" viewBox="0 0 400 310" role="img" aria-label="case-studies: Django, Docker. The problem: A rate limit had to hold under parallel requests, and a deploy could open no new ports. What I did: Wrote up what went wrong in both, what I chose, how I tested it, and what I traded away.">
+<g font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<rect x="4.500" y="4.500" width="391" height="301" rx="6" fill="#161b22" stroke="#6b7a94"/>
+<g transform="translate(24 23)" fill="none" stroke="#f0875f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.500h9l5 5v14H4zM13 1.500v5h5M7.500 11.500h7M7.500 15.500h7"/></g>
+<text x="58" y="40" font-size="17" font-weight="600" fill="#f0f3f8">case-studies</text>
+<rect x="24" y="60" width="64" height="26" rx="4" fill="#262e3b"/><text x="56.0" y="77.500" font-size="13" text-anchor="middle" fill="#f0f3f8">Django</text>
+<rect x="96" y="60" width="63" height="26" rx="4" fill="#262e3b"/><text x="127.5" y="77.500" font-size="13" text-anchor="middle" fill="#f0f3f8">Docker</text>
+<text x="24" y="116" font-size="13" font-weight="600" fill="#f0f3f8">The problem</text>
+<text x="24" y="137" font-size="14" fill="#a9b4c6">A rate limit had to hold under parallel requests,</text>
+<text x="24" y="157" font-size="14" fill="#a9b4c6">and a deploy could open no new ports.</text>
+<text x="24" y="189" font-size="13" font-weight="600" fill="#f0f3f8">What I did</text>
+<text x="24" y="210" font-size="14" fill="#a9b4c6">Wrote up what went wrong in both, what I chose,</text>
+<text x="24" y="230" font-size="14" fill="#a9b4c6">how I tested it, and what I traded away.</text>
+<text x="24" y="288" font-size="13" font-weight="600" fill="#f0875f">See the project &#8594;</text>
+</g>
+</svg>
