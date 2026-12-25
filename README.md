@@ -4,8 +4,6 @@
 
 <em>"The price of reliability is the pursuit of the utmost simplicity."</em><br>Tony Hoare, 1980 Turing Award lecture
 
-**I build backends that stay up, stay fast and don't book the same customer twice.**
-
 Philippines (UTC+8) &nbsp;&bull;&nbsp; Open to remote or hybrid work
 
 <a href="https://github.com/ReidoBoss/callguard"><img src=".assets/award.svg" alt="First place, FUTURE FORGE: The ALMA Hackathon, October 2026. Won with callguard, in a team of four."></a>
