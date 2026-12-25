@@ -2,7 +2,7 @@
 
 # Daryllson Jumaoas
 
-<em>"The price of reliability is the pursuit of the utmost simplicity."</em><br>Tony Hoare, 1980 Turing Award lecture
+<em>"The price of reliability is the pursuit of the utmost simplicity."</em><br>Tony Hoare, 1980
 
 Philippines (UTC+8) &nbsp;&bull;&nbsp; Open to remote or hybrid work
 
