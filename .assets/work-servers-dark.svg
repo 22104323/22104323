@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="184" viewBox="0 0 400 184" role="img" aria-label="Servers: Linux, Docker, Ansible, GitHub Actions. A staging server that deploys itself without opening a new port. Read the case study.">
+<g font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<rect x="4.500" y="4.500" width="391" height="175" rx="6" fill="#161b22" stroke="#6b7a94"/>
+<g transform="translate(24 23)" fill="none" stroke="#f0875f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 1.500 19.500 4.500v6c0 5-3.500 8.300-8.500 10-5-1.700-8.500-5-8.500-10v-6z"/><path d="m7.500 11 2.500 2.500 4.500-5"/></g>
+<text x="58" y="40" font-size="17" font-weight="600" fill="#f0f3f8">Servers</text>
+<rect x="24" y="60" width="52" height="26" rx="4" fill="#262e3b"/><text x="50.0" y="77.500" font-size="13" text-anchor="middle" fill="#f0f3f8">Linux</text>
+<rect x="84" y="60" width="63" height="26" rx="4" fill="#262e3b"/><text x="115.5" y="77.500" font-size="13" text-anchor="middle" fill="#f0f3f8">Docker</text>
+<rect x="155" y="60" width="64" height="26" rx="4" fill="#262e3b"/><text x="187.0" y="77.500" font-size="13" text-anchor="middle" fill="#f0f3f8">Ansible</text>
+<rect x="227" y="60" width="113" height="26" rx="4" fill="#262e3b"/><text x="283.5" y="77.500" font-size="13" text-anchor="middle" fill="#f0f3f8">GitHub Actions</text>
+<text x="24" y="113" font-size="14" fill="#a9b4c6">A staging server that deploys itself</text>
+<text x="24" y="133" font-size="14" fill="#a9b4c6">without opening a new port</text>
+<text x="24" y="163" font-size="13" font-weight="600" fill="#f0875f">Read the case study &#8594;</text>
+</g>
+</svg>

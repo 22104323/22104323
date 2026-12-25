@@ -36,13 +36,27 @@ Then I tried to break it. Too many connections shut the server down and a frozen
 
 ## What I work with
 
-| Area | Tools |
-|---|---|
-| **Backend** | Python, FastAPI, Django, Node.js, Rust |
-| **Data** | PostgreSQL, Redis |
-| **Servers** | Linux, Docker, Ansible, GitHub Actions |
-| **Front end** | TypeScript, React, Next.js, Vue |
+Each card links to one piece of work from that area.
+
+<div align="center">
+
+<a href="https://github.com/buildsbydaryll/case-studies/blob/main/rate-limit-under-concurrency.md"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/work-backend-dark.svg"><img src=".assets/work-backend-light.svg" alt="Backend: Python, FastAPI, Django, Node.js, Rust. A contact form limit that holds when requests arrive in parallel. Read the case study."></picture></a>
+<a href="https://github.com/buildsbydaryll/my-redis"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/work-data-dark.svg"><img src=".assets/work-data-light.svg" alt="Data: PostgreSQL, Redis. Repeated reads cut from 109 ms to 0.55 ms with a Redis I wrote myself. See the project."></picture></a>
+<a href="https://github.com/buildsbydaryll/case-studies/blob/main/staging-with-no-open-ports.md"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/work-servers-dark.svg"><img src=".assets/work-servers-light.svg" alt="Servers: Linux, Docker, Ansible, GitHub Actions. A staging server that deploys itself without opening a new port. Read the case study."></picture></a>
+<a href="https://github.com/ReidoBoss/callguard"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/work-frontend-dark.svg"><img src=".assets/work-frontend-light.svg" alt="Front end: TypeScript, React, Next.js, Vue. The app our team of four built to win the ALMA Hackathon 2026. See the project."></picture></a>
+
+</div>
 
 ## Get in touch
 
-I'm looking for backend, platform and DevOps work. Write to me at [work.jumaoasjames@gmail.com](mailto:work.jumaoasjames@gmail.com).
+**Looking for a backend, platform or DevOps engineer?** Tell me what you're building, or what keeps breaking. I work from the Philippines (UTC+8), and I'm open to remote or hybrid roles.
+
+<div align="center">
+
+<a href="mailto:work.jumaoasjames@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/contact-mail-dark.svg"><img src=".assets/contact-mail-light.svg" alt="Email me. Write to me directly."></picture></a>
+<a href="https://portfolio-ryle.vercel.app/#get-in-touch"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/contact-call-dark.svg"><img src=".assets/contact-call-light.svg" alt="Book a free call. 30 minutes, on my portfolio."></picture></a>
+<a href="https://www.linkedin.com/in/jamesjumaoas/"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/contact-linkedin-dark.svg"><img src=".assets/contact-linkedin-light.svg" alt="LinkedIn. See my work history."></picture></a>
+
+</div>
+
+My email address is [work.jumaoasjames@gmail.com](mailto:work.jumaoasjames@gmail.com).
