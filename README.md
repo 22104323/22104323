@@ -6,9 +6,12 @@
 
 Philippines (UTC+8) &nbsp;&bull;&nbsp; Open to remote or hybrid work
 
-[![Portfolio][portfolio-shield]][portfolio-url]
-[![Email][email-shield]][email-url]
-[![Daryll's Beehive][beehive-shield]][beehive-url]
+<a href="https://portfolio-ryle.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/portfolio-dark.svg"><img src=".assets/portfolio-light.svg" alt="Portfolio" height="52"></picture></a>
+<a href="https://www.linkedin.com/in/jamesjumaoas/"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/linkedin-dark.svg"><img src=".assets/linkedin-light.svg" alt="LinkedIn" height="52"></picture></a>
+<a href="mailto:work.jumaoasjames@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/email-dark.svg"><img src=".assets/email-light.svg" alt="Email" height="52"></picture></a>
+<a href="https://github.com/buildsbydaryll"><picture><source media="(prefers-color-scheme: dark)" srcset=".assets/beehive-dark.svg"><img src=".assets/beehive-light.svg" alt="Daryll's Beehive" height="52"></picture></a>
+
+<img src="https://komarev.com/ghpvc/?username=22104323&label=Profile+views&color=4f5d75&style=flat-square" alt="Profile view count">
 
 </div>
 
@@ -43,10 +46,3 @@ Then I tried to break it. Too many connections shut the server down and a frozen
 ## Get in touch
 
 I'm looking for backend, platform and DevOps work. Write to me at [work.jumaoasjames@gmail.com](mailto:work.jumaoasjames@gmail.com).
-
-[portfolio-shield]: https://img.shields.io/badge/Portfolio-2d3142?style=for-the-badge
-[portfolio-url]: https://portfolio-ryle.vercel.app/
-[email-shield]: https://img.shields.io/badge/Email-4f5d75?style=for-the-badge
-[email-url]: mailto:work.jumaoasjames@gmail.com
-[beehive-shield]: https://img.shields.io/badge/Daryll's_Beehive-bf4520?style=for-the-badge
-[beehive-url]: https://github.com/buildsbydaryll
