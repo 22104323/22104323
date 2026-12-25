@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="104" viewBox="0 0 400 104" role="img" aria-label="First place, FUTURE FORGE: The ALMA Hackathon, October 2026. Won with callguard, in a team of four.">
+<rect x="4.5" y="4.5" width="391" height="95" rx="6" fill="#161b22" stroke="#e3b341"/>
+<g transform="translate(24 22)">
+<path d="M13 9H4v5c0 8 5 13 12 14M43 9h9v5c0 8-5 13-12 14" fill="none" stroke="#b98a22" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 3h32v17c0 10-7 17-16 17s-16-7-16-17z" fill="#e3b341"/>
+<path d="M17 7h5v13c0 5 1.500 8.500 4 11-5.500-1.500-9-6-9-12z" fill="#f5d888"/>
+<path d="M25 36h6v9h-6z" fill="#b98a22"/>
+<rect x="16" y="45" width="24" height="5" rx="1.500" fill="#e3b341"/>
+<rect x="12" y="50" width="32" height="8" rx="2" fill="#b98a22"/>
+<path d="M29.500 25V12.500L26 14.500" fill="none" stroke="#161b22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<text x="100" y="40" font-size="18" font-weight="600" fill="#f0f3f8">First place</text>
+<text x="100" y="61" font-size="14" fill="#f0f3f8">FUTURE FORGE: The ALMA Hackathon</text>
+<text x="100" y="81" font-size="13" fill="#a9b4c6">October 2026, with callguard, team of four</text>
+</g>
+</svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="334" viewBox="0 0 400 334" role="img" aria-label="callguard: Vue, Gemma 4. The problem: Call centers check the quality of their calls, but the recordings are private. What I did: Worked on the product and front end in a team of four. It checks calls with an AI model on local hardware, so the recordings stay in the building. First place, ALMA Hackathon 2026.">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="310" viewBox="0 0 400 310" role="img" aria-label="callguard: Vue, Gemma 4. The problem: Call centers check the quality of their calls, but the recordings are private. What I did: Worked on the product and front end in a team of four. It checks calls with an AI model on local hardware, so the recordings stay in the building.">
 <g font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
-<rect x="4.500" y="4.500" width="391" height="325" rx="6" fill="#161b22" stroke="#6b7a94"/>
+<rect x="4.500" y="4.500" width="391" height="301" rx="6" fill="#161b22" stroke="#6b7a94"/>
 <g transform="translate(24 23)" fill="none" stroke="#f0875f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13v-2a8 8 0 0 1 16 0v2"/><rect x="1.500" y="12" width="4.500" height="7" rx="1.500"/><rect x="16" y="12" width="4.500" height="7" rx="1.500"/></g>
 <text x="58" y="40" font-size="17" font-weight="600" fill="#f0f3f8">callguard</text>
 <rect x="24" y="60" width="42" height="26" rx="4" fill="#262e3b"/><text x="45.0" y="77.500" font-size="13" text-anchor="middle" fill="#f0f3f8">Vue</text>
@@ -12,7 +12,6 @@
 <text x="24" y="210" font-size="14" fill="#a9b4c6">Worked on the product and front end in a team</text>
 <text x="24" y="230" font-size="14" fill="#a9b4c6">of four. It checks calls with an AI model on local</text>
 <text x="24" y="250" font-size="14" fill="#a9b4c6">hardware, so the recordings stay in the building.</text>
-<text x="24" y="282" font-size="14" font-weight="600" fill="#f0f3f8">First place, ALMA Hackathon 2026</text>
-<text x="24" y="312" font-size="13" font-weight="600" fill="#f0875f">See the project &#8594;</text>
+<text x="24" y="288" font-size="13" font-weight="600" fill="#f0875f">See the project &#8594;</text>
 </g>
 </svg>
