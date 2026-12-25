@@ -4,7 +4,7 @@
 
 <em>"The price of reliability is the pursuit of the utmost simplicity."</em><br>Tony Hoare, 1980
 
-Philippines (UTC+8) &nbsp;&bull;&nbsp; Open to remote or hybrid work
+Philippines (UTC+8) &nbsp;&bull;&nbsp; Open to work
 
 <a href="https://github.com/ReidoBoss/callguard"><img src=".assets/award.svg" alt="First place, FUTURE FORGE: The ALMA Hackathon, October 2026. Won with callguard, in a team of four."></a>
 
