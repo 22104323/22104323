@@ -2,7 +2,9 @@
 
 # Daryllson Jumaoas
 
-**I fix double bookings, slow database reads and servers that crash under load.<br>I write the tests that prove it, too.**
+<em>"The price of reliability is the pursuit of the utmost simplicity."</em><br>Tony Hoare, 1980 Turing Award lecture
+
+**I build backends that stay up, stay fast and don't book the same customer twice.**
 
 Philippines (UTC+8) &nbsp;&bull;&nbsp; Open to remote or hybrid work
 
